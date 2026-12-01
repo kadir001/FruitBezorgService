@@ -7,3 +7,9 @@
 .fruit-counter.active {
     border-color: #5722CD;
 }
+
+.fruit-counter-controls {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}

@@ -5,6 +5,7 @@ import Form from "./components/Form.jsx";
 import FruitList from "./components/FruitList.jsx";
 import ResetButton from "./components/Resetbutton.jsx";
 import FruitTotal from "./components/FruitTotal.jsx";
+import InputField from "./components/InputField.jsx";
 
 function App() {
     const [fruits, setFruits] = useState([
